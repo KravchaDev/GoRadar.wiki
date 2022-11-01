@@ -1,0 +1,1 @@
+[![модуль на pkg.go.dev](https://img.shields.io/badge/модуль_на_pkg.go.dev-3131E5?style=for-the-badge&logo=go&logoColor=FF4500)](https://pkg.go.dev/github.com/kravchadev/radar)  [![пилигрим.тех канал](https://img.shields.io/badge/пилигрим.тех%20канал-3131E5?style=for-the-badge&logo=Telegraph&logoColor=FF4500)](https://t.me/piligrimtech)
